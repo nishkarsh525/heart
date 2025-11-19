@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Neon Heart</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="canvas-container"></div>
+
+    <div class="top-text">
+        <h1>ONLY HER>>></h1>
+        <p>ALWAYS HER</p>
+    </div>
+
+    <div class="bottom-text">
+        <h2 id="name-text">For Myra</h2>
+    </div>
+
+    <div class="controls">
+        <button class="theme-btn molten active" onclick="changeTheme('molten')">Molten</button>
+        <button class="theme-btn cosmic" onclick="changeTheme('cosmic')">Cosmic</button>
+        <button class="theme-btn emerald" onclick="changeTheme('emerald')">Emerald</button>
+        <button class="theme-btn morph" onclick="changeTheme('morph')">Morph</button>
+
+        <div class="separator"></div>
+
+        <button class="animate-btn" onclick="toggleAnimation()">
+            <div class="status-dot" id="status-dot"></div>
+            <span>Animate</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
